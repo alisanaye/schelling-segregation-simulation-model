@@ -1,0 +1,5 @@
+﻿# Uncomment these lines when crates.io is only reachable through a local proxy.
+# [http]
+# proxy = "http://127.0.0.1:12334"
+# timeout = 60
+
